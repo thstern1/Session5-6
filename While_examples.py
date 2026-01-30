@@ -33,4 +33,3 @@ while True:
     print(f"Iteration {it}: I am spending {spend}")
     money = money - spend
 
-
